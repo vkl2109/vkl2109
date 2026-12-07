@@ -38,6 +38,4 @@ Full Stack Software Engineer/Developer | Columbia University | Multi-Instrumenta
 
 [![GitHub Streak](http://github-readme-streak-stats.herokuapp.com?user=vkl2109&theme=dark&background=000000)](https://git.io/streak-stats)
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=vkl2109&layout=compact&theme=vision-friendly-dark&count_private=true)](https://github.com/anuraghazra/github-readme-stats)
-
 </div>
